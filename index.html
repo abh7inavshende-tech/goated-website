@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>St. Vincent Pallotti School, Nagpur | School Study Material</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f8ff;
+            color: #172554;
+        }
+
+        /* HEADER */
+        header {
+            background: white;
+            padding: 15px 5%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+        }
+
+        .school-name h1 {
+            font-family: Georgia, serif;
+            font-size: 25px;
+            color: #063b91;
+        }
+
+        .school-name p {
+            color: #e58b00;
+            font-size: 16px;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+
+        /* NAVIGATION */
+        nav {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #063b91;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #e58b00;
+        }
+
+        .login-button {
+            background: #f28c00;
+            color: white !important;
+            padding: 11px 18px;
+            border-radius: 25px;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 470px;
+            background:
+                linear-gradient(rgba(3, 45, 105, 0.80), rgba(3, 45, 105, 0.80)),
+                url("https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1600&q=80");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 50px 20px;
+        }
+
+        .hero-content {
+            max-width: 900px;
+        }
+
+        .hero h2 {
+            font-family: Georgia, serif;
+            font-size: 52px;
+            margin-bottom: 15px;
+        }
+
+        .hero h3 {
+            font-size: 30px;
+            color: #ffd34e;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .hero-buttons a {
+            display: inline-block;
+            padding: 14px 25px;
+            margin: 5px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .primary-button {
+            background: #ffb703;
+            color: #09245b;
+        }
+
+        .secondary-button {
+            background: white;
+            color: #063b91;
+        }
+
+        /* FEATURES */
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            padding: 40px 5%;
+            background: white;
+        }
+
+        .feature {
+            width: 200px;
+            padding: 25px 15px;
+            text-align: center;
+            border-radius: 15px;
+            background: #edf5ff;
+            border: 1px solid #cbdcf8;
+        }
+
+        .feature-icon {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        .feature h3 {
+            color: #063b91;
+            margin-bottom: 8px;
+        }
+
+        /* GENERAL SECTION */
+        section {
+            padding: 60px 6%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-family: Georgia, serif;
+            font-size: 34px;
+            color: #063b91;
+            margin-bottom: 10px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #555;
+            margin-bottom: 35px;
+        }
+
+        /* SUBJECTS */
+        .subjects {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .subject-card {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 18px;
+            text-align: center;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+            border-top: 5px solid #063b91;
+            transition: 0.3s;
+        }
+
+        .subject-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .subject-icon {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .subject-card h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .subject-card p {
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .view-button {
+            display: inline-block;
+            background: #063b91;
+            color: white;
+            padding: 10px 18px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* CLASSES */
+        .classes-section {
+            background: #edf4ff;
+        }
+
+        .classes {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .class-card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            font-size: 21px;
+            font-weight: bold;
+            color: #063b91;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .class-card:hover {
+            background: #063b91;
+            color: white;
+            transform: scale(1.04);
+        }
+
+        /* STUDY MATERIAL */
+        .material-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .material-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        .material-card h3 {
+            color: #063b91;
+            margin-bottom: 12px;
+        }
+
+        .material-card p {
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        /* ANNOUNCEMENTS */
+        .announcement-section {
+            background: white;
+        }
+
+        .announcement-box {
+            max-width: 900px;
+            margin: auto;
+            background: #fff8df;
+            border-left: 6px solid #f28c00;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .announcement-box p {
+            padding: 10px 0;
+            border-bottom: 1px solid #eadfb8;
+        }
+
+        .announcement-box p:last-child {
+            border-bottom: none;
+        }
+
+        /* WHY US */
+        .why-us {
+            background: #063b91;
+            color: white;
+            text-align: center;
+        }
+
+        .why-us .section-title {
+            color: white;
+        }
+
+        .benefits {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .benefit {
+            max-width: 220px;
+        }
+
+        .benefit h3 {
+            margin-bottom: 8px;
+            color: #ffd34e;
+        }
+
+        /* CONTACT */
+        .contact {
+            text-align: center;
+            background: #f5f8ff;
+        }
+
+        .contact-button {
+            display: inline-block;
+            margin-top: 20px;
+            background: #20a85a;
+            color: white;
+            padding: 14px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #031f52;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        footer h2 {
+            font-family: Georgia, serif;
+            margin-bottom: 10px;
+        }
+
+        footer p {
+            margin: 5px;
+            color: #dce7ff;
+        }
+
+        /* MOBILE */
+        @media (max-width: 900px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            .subjects {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .classes {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .material-container {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h2 {
+                font-size: 38px;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            .subjects {
+                grid-template-columns: 1fr;
+            }
+
+            .classes {
+                grid-template-columns: 1fr;
+            }
+
+            .school-name h1 {
+                font-size: 19px;
+            }
+
+            .hero h2 {
+                font-size: 32px;
+            }
+
+            .hero h3 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo-area">
+
+        <img src="logo.png"
+             alt="St Vincent Pallotti School Logo"
+             class="logo">
+
+        <div class="school-name">
+            <h1>ST. VINCENT PALLOTTI SCHOOL, NAGPUR</h1>
+            <p>School Study Material</p>
+        </div>
+
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#classes">Classes</a>
+        <a href="#subjects">Subjects</a>
+        <a href="#material">Study Material</a>
+        <button onclick="openContact()" class="contact-btn">
+    📞 Contact Us
+</button>
+        <a href="#" onclick="openLogin(); return false;">Student Login</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h2>Welcome to St. Vincent Pallotti</h2>
+
+        <h3>School Study Material</h3>
+
+        <p>
+            Learn • Understand • Practice • Excel
+        </p>
+
+        <p>
+            Quality learning resources, worksheets, practice questions
+            and revision material for Classes 1 to 8.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#subjects" class="primary-button">
+                📚 Explore Subjects
+            </a>
+
+            <a href="#material" class="secondary-button">
+                📝 Study Material
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURES -->
+
+<div class="features">
+
+    <div class="feature">
+        <div class="feature-icon">📚</div>
+        <h3>Study Material</h3>
+        <p>Easy-to-understand learning resources.</p>
+    </div>
+
+    <div class="feature">
+        <div class="feature-icon">✏️</div>
+        <h3>Practice</h3>
+        <p>Practice questions and worksheets.</p>
+    </div>
+
+    <div class="feature">
+        <div class="feature-icon">📝</div>
+        <h3>Worksheets</h3>
+        <p>Chapter-wise practice worksheets.</p>
+    </div>
+
+    <div class="feature">
+        <div class="feature-icon">🏆</div>
+        <h3>Revision</h3>
+        <p>Prepare confidently for examinations.</p>
+    </div>
+
+</div>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <h2 class="section-title">About Our Learning Platform</h2>
+
+    <p class="section-subtitle">
+        Supporting students with clear explanations and regular practice.
+    </p>
+
+    <div style="max-width:850px;margin:auto;text-align:center;font-size:18px;line-height:1.8;">
+
+        <p>
+            Welcome to the St. Vincent Pallotti School Study Material
+            platform. This website is designed to help students from
+            Classes 6 to 8 learn their subjects, revise important concepts
+            and practise through worksheets and questions.
+        </p>
+
+        <br>
+
+        <p>
+            Our aim is to make learning simple, interesting and effective.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- SUBJECTS -->
+
+<section id="subjects">
+
+    <h2 class="section-title">Study Material by Subject</h2>
+
+    <p class="section-subtitle">
+        Choose a subject to explore learning resources.
+    </p>
+
+    <div class="subjects">
+
+        <div class="subject-card">
+            <div class="subject-icon">🔢</div>
+            <h3>Mathematics</h3>
+            <p>
+                Concepts, examples, practice questions,
+                worksheets and tests.
+            </p>
+            <a href="#" class="view-button">View Material</a>
+        </div>
+
+        <div class="subject-card">
+            <div class="subject-icon">🔬</div>
+            <h3>Science</h3>
+            <p>
+                Chapter explanations, diagrams,
+                questions and revision.
+            </p>
+            <a href="#" class="view-button">View Material</a>
+        </div>
+
+        <div class="subject-card">
+            <div class="subject-icon">📖</div>
+            <h3>English</h3>
+            <p>
+                Grammar, writing, literature,
+                vocabulary and practice.
+            </p>
+            <a href="#" class="view-button">View Material</a>
+        </div>
+
+        <div class="subject-card">
+            <div class="subject-icon">🌍</div>
+            <h3>Social Science</h3>
+            <p>
+                History, Geography, Civics
+                and revision material.
+            </p>
+            <a href="#" class="view-button">View Material</a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CLASSES -->
+
+<section class="classes-section" id="classes">
+
+    <h2 class="section-title">Classes 6 to 8</h2>
+
+    <p class="section-subtitle">
+        Select your class to find study resources.
+    </p>
+
+    <div class="classes">
+
+
+        <div class="class-card">Class 6</div>
+        <div class="class-card">Class 7</div>
+        <div class="class-card">Class 8</div>
+
+    </div>
+
+</section>
+
+
+<!-- STUDY MATERIAL -->
+
+<section id="material">
+
+    <h2 class="section-title">School Study Material</h2>
+
+    <p class="section-subtitle">
+        Learn, practise and revise with our resources.
+    </p>
+
+    <div class="material-container">
+
+        <div class="material-card">
+            <h3>📘 Chapter Notes</h3>
+            <p>
+                Simple notes covering important concepts
+                from each chapter.
+            </p>
+            <a href="#" class="view-button" onclick="requireLogin('Chapter Notes'); return false;">
+                Explore Notes
+            </a>
+        </div>
+
+        <div class="material-card">
+            <h3>📝 Worksheets</h3>
+            <p>
+                Printable worksheets for regular practice
+                and revision.
+            </p>
+            <a href="#" class="view-button" onclick="requireLogin('Worksheets'); return false;">
+                View Worksheets
+            </a>
+        </div>
+
+        <div class="material-card">
+            <h3>❓ Question Banks</h3>
+            <p>
+                Important questions for practice
+                and examination preparation.
+            </p>
+            <a href="#" class="view-button" onclick="requireLogin('Question Banks'); return false;">
+                Practice Questions
+            </a>
+        </div>
+
+        <div class="material-card">
+            <h3>🧠 Online Quizzes</h3>
+            <p>
+                Test your knowledge with interactive
+                quizzes.
+            </p>
+            <a href="#" class="view-button" onclick="requireLogin('Online Quizzes'); return false;">
+                Take a Quiz
+            </a>
+        </div>
+
+        <div class="material-card">
+            <h3>🔄 Revision Material</h3>
+            <p>
+                Quick revision resources before
+                your examinations.
+            </p>
+            <a href="#" class="view-button" onclick="requireLogin('Revision Material'); return false;">
+                Revise Now
+            </a>
+        </div>
+
+        <div class="material-card">
+            <h3>🏆 Test Papers</h3>
+            <p>
+                Practice papers to improve confidence
+                and examination skills.
+            </p>
+            <a href="#" class="view-button" onclick="requireLogin('Test Papers'); return false;">
+                View Tests
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ANNOUNCEMENTS -->
+
+<section class="announcement-section">
+
+    <h2 class="section-title">📢 Latest Announcements</h2>
+
+    <p class="section-subtitle">
+        Important updates for students and parents.
+    </p>
+
+    <div class="announcement-box">
+
+        <p>🟠 New worksheets will be added regularly.</p>
+
+        <p>🔵 Chapter-wise study material is being prepared.</p>
+
+        <p>🟢 Practice questions and revision material are available.</p>
+
+        <p>🟣 Stay connected for new learning resources.</p>
+
+    </div>
+
+</section>
+
+
+<!-- WHY US -->
+
+<section class="why-us">
+
+    <h2 class="section-title">Why Use Our Study Material?</h2>
+
+    <div class="benefits">
+
+        <div class="benefit">
+            <h3>✓ Simple</h3>
+            <p>
+                Concepts explained in an easy-to-understand way.
+            </p>
+        </div>
+
+        <div class="benefit">
+            <h3>✓ Practice</h3>
+            <p>
+                Regular worksheets and questions help strengthen concepts.
+            </p>
+        </div>
+
+        <div class="benefit">
+            <h3>✓ Revision</h3>
+            <p>
+                Quick revision material helps students prepare for tests.
+            </p>
+        </div>
+
+        <div class="benefit">
+            <h3>✓ Confidence</h3>
+            <p>
+                Regular practice helps students become confident learners.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h2 class="section-title">Need Help?</h2>
+
+    <p class="section-subtitle">
+        Students and parents can contact us for more information.
+    </p>
+
+    <a href="#" class="contact-button">
+        📞 Contact Us
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>St. Vincent Pallotti School, Nagpur</h2>
+
+    <p>School Study Material</p>
+
+    <p>Learn • Practice • Excel</p>
+
+    <br>
+
+    <p>© 2026 St. Vincent Pallotti School, Nagpur</p>
+
+</footer>
+<!-- CREDITS -->
+<section class="credits-section">
+    <h2>Credits</h2>
+
+    <p class="credits-intro">
+        Website created with teamwork and dedication by
+    </p>
+
+    <div class="credits-names">
+        <span>Abhinav Amol Shende</span>
+        <span>Rijul Rahul Tasare</span>
+    </div>
+
+    <p class="credits-footer">
+        St. Vincent Pallotti School Website
+    </p>
+</section>
+
+<style>
+    .credits-section {
+        text-align: center;
+        padding: 60px 20px 35px;
+        margin-top: 50px;
+        border-top: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .credits-section h2 {
+        font-size: 28px;
+        margin-bottom: 12px;
+    }
+
+    .credits-intro {
+        opacity: 0.75;
+        margin-bottom: 25px;
+    }
+
+    .credits-names {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .credits-names span {
+        padding: 10px 18px;
+        border-radius: 20px;
+       background: rgba(255, 255, 255, 0.08);
+        font-weight: 500;
+    }
+
+    .credits-footer {
+        margin-top: 30px;
+        font-size: 13px;
+        opacity: 0.5;
+    }
+</style>
+<script>
+    function requireLogin(sectionName) {
+
+        openLogin();
+
+        document.getElementById("loginMessage").textContent =
+            "Please login to access " + sectionName + ".";
+        
+        document.getElementById("loginMessage").style.color = "#16458f";
+    }
+</script>
+<script>
+
+function openContact() {
+    document.getElementById("contactModal").style.display = "flex";
+}
+
+function closeContact() {
+    document.getElementById("contactModal").style.display = "none";
+}
+
+window.onclick = function(event) {
+
+    const modal = document.getElementById("contactModal");
+
+    if (event.target === modal) {
+        modal.style.display = "none";
+    }
+
+}
+
+</script>
+</body>
+<!-- STUDENT LOGIN MODAL -->
+<div id="loginModal" class="login-modal">
+
+    <div class="login-box">
+
+        <button class="close-login" onclick="closeLogin()">×</button>
+
+        <div class="login-icon">🎓</div>
+
+        <h2>Student Login</h2>
+        <p>Welcome back! Please login to continue.</p>
+
+        <label for="loginUsername">Student ID</label>
+        <input
+            type="text"
+            id="loginUsername"
+            placeholder="Enter your Student ID"
+        >
+
+        <label for="loginPassword">Password</label>
+        <input
+            type="password"
+            id="loginPassword"
+            placeholder="Enter your password"
+        >
+
+        <button class="login-submit" onclick="studentLogin()">
+            Login
+        </button>
+
+        <p id="loginMessage" class="login-message"></p>
+
+    </div>
+
+</div>
+
+
+<style>
+    /* LOGIN MODAL */
+    .login-modal {
+        display: none;
+        position: fixed;
+        z-index: 9999;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.65);
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .login-box {
+        position: relative;
+        width: 100%;
+        max-width: 420px;
+        background: white;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        text-align: left;
+    }
+
+    .login-icon {
+        text-align: center;
+        font-size: 45px;
+        margin-bottom: 10px;
+    }
+
+    .login-box h2 {
+        text-align: center;
+        color: #16458f;
+        font-size: 30px;
+        margin: 0 0 8px;
+    }
+
+    .login-box > p {
+        text-align: center;
+        color: #666;
+        margin-bottom: 30px;
+    }
+
+    .login-box label {
+        display: block;
+        margin-top: 18px;
+        margin-bottom: 7px;
+        font-weight: bold;
+        color: #333;
+    }
+
+    .login-box input {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 13px 15px;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        font-size: 16px;
+        outline: none;
+    }
+
+    .login-box input:focus {
+        border-color: #16458f;
+    }
+
+    .login-submit {
+        width: 100%;
+        margin-top: 25px;
+        padding: 14px;
+        border: none;
+        border-radius: 10px;
+        background: #f59b00;
+        color: white;
+        font-size: 17px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .login-submit:hover {
+        background: #e58d00;
+    }
+
+    .close-login {
+        position: absolute;
+        top: 12px;
+        right: 16px;
+        border: none;
+        background: none;
+        font-size: 30px;
+        color: #777;
+        cursor: pointer;
+    }
+
+    .login-message {
+        min-height: 20px;
+        margin-top: 15px;
+        text-align: center;
+        font-weight: bold;
+    }
+    /* CONTACT POPUP */
+
+.contact-modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(6px);
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-glass-box {
+    position: relative;
+    width: 380px;
+    padding: 40px 30px;
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.22);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 25px;
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+    color: white;
+}
+
+.contact-glass-box h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.contact-glass-box p {
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.phone-number {
+    font-size: 27px;
+    font-weight: bold;
+    padding: 15px;
+    margin: 20px 0;
+
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 15px;
+
+    letter-spacing: 2px;
+}
+
+.close-contact {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+
+    background: transparent;
+    border: none;
+    color: white;
+
+    font-size: 32px;
+    cursor: pointer;
+}
+
+.contact-icon {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+</style>
+
+
+<script>
+    /* YOUR PERSONAL LOGIN */
+    const MY_STUDENT_ID = "abhinav";
+    const MY_PASSWORD = "12345";
+
+    function openLogin() {
+        document.getElementById("loginModal").style.display = "flex";
+        document.getElementById("loginUsername").focus();
+    }
+
+    function closeLogin() {
+        document.getElementById("loginModal").style.display = "none";
+        document.getElementById("loginMessage").textContent = "";
+    }
+
+    function studentLogin() {
+
+        const username =
+            document.getElementById("loginUsername").value;
+
+        const password =
+            document.getElementById("loginPassword").value;
+
+        const message =
+            document.getElementById("loginMessage");
+
+        if (username === MY_STUDENT_ID && password === MY_PASSWORD) {
+
+            message.style.color = "green";
+            message.textContent = "Login successful! 🎉";
+
+            setTimeout(function() {
+                window.location.href = "#study-material";
+                closeLogin();
+            }, 800);
+
+        } else {
+
+            message.style.color = "red";
+            message.textContent = "Incorrect Student ID or password.";
+
+        }
+    }
+
+    /* Close when clicking outside the login box */
+    document.getElementById("loginModal").addEventListener("click", function(event) {
+        if (event.target === this) {
+            closeLogin();
+        }
+    });
+</script>
+<!-- CONTACT GLASS BOX -->
+
+<div id="contactModal" class="contact-modal">
+
+    <div class="contact-glass-box">
+
+        <button class="close-contact" onclick="closeContact()">×</button>
+
+        <div class="contact-icon">📞</div>
+
+        <h2>Contact Us</h2>
+
+        <p>St. Vincent Pallotti School, Nagpur</p>
+
+        <div class="phone-number">
+            📱 98765 43210
+        </div>
+
+        <p class="contact-message">
+            For enquiries and further information,
+            please contact us.
+        </p>
+
+        <a href="tel:919876543210" class="call-button">
+            📞 Call Now
+        </a>
+
+    </div>
+
+</div>
+<!-- CONTACT POPUP -->
+
+<div id="contactModal" class="contact-modal">
+
+    <div class="contact-glass-box">
+
+        <button class="close-contact" onclick="closeContact()">×</button>
+
+        <div class="contact-icon">📞</div>
+
+        <h2>Contact Us</h2>
+
+        <p>St. Vincent Pallotti School, Nagpur</p>
+
+        <div class="phone-number">
+            98765 43210
+        </div>
+
+        <p>
+            For enquiries, please contact us.
+        </p>
+
+    </div>
+
+</div>
+</html>
